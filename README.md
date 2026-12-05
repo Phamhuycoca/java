@@ -1,4 +1,4 @@
-# Lộ trình Java Backend: từ Java Core đến Spring Boot
+# Lộ trình Java Backend: Java Core → Spring Boot → Docker → Kubernetes
 
 Bộ tài liệu tự học gồm 2 giai đoạn, mỗi chủ đề là một bài riêng (lý thuyết, code mẫu, lỗi hay gặp, câu hỏi phỏng vấn, bài tập).
 
@@ -19,6 +19,16 @@ tailieu/
     ├── 01-spring-core.md
     ├── ...
     └── 17-deploy-to-cloud.md
+└── 03-docker/
+    ├── ROADMAP.md                ← lộ trình Docker cơ bản → nâng cao (14 bài)
+    ├── 01-container-docker-overview.md
+    ├── ...
+    └── 14-orchestration.md
+└── 04-kubernetes/
+    ├── ROADMAP.md                ← lộ trình Kubernetes cơ bản → nâng cao (16 bài)
+    ├── 01-architecture-kubectl.md
+    ├── ...
+    └── 16-cloud-operator-mesh.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -63,6 +73,54 @@ tailieu/
 | 15 | [Packaging & Container](02-spring-boot/15-packaging-container.md) | ⭐ |
 | 16 | [CI/CD](02-spring-boot/16-ci-cd.md) | |
 | 17 | [Deploy to Cloud](02-spring-boot/17-deploy-to-cloud.md) | |
+
+## Giai đoạn 3: Docker cơ bản → nâng cao ([ROADMAP](03-docker/ROADMAP.md))
+
+*Understand → Build → Compose → Secure → Ship*
+
+| # | Bài | Cấp độ | Must-know |
+|---|-----|--------|:---:|
+| 1 | [Container & Docker](03-docker/01-container-docker-overview.md) | 🟢 Cơ bản | |
+| 2 | [Image & Container CLI](03-docker/02-image-container-cli.md) | 🟢 Cơ bản | |
+| 3 | [Dockerfile](03-docker/03-dockerfile.md) | 🟢 Cơ bản | ⭐ |
+| 4 | [Volumes & Storage](03-docker/04-volumes-storage.md) | 🟢 Cơ bản | |
+| 5 | [Networking](03-docker/05-networking.md) | 🟡 Trung cấp | ⭐ |
+| 6 | [Image Optimization & Multi-stage](03-docker/06-image-optimization.md) | 🟡 Trung cấp | ⭐ |
+| 7 | [Docker Compose](03-docker/07-docker-compose.md) | 🟡 Trung cấp | ⭐ |
+| 8 | [Registry & Phân phối Image](03-docker/08-registry.md) | 🟡 Trung cấp | |
+| 9 | [Config & Secrets](03-docker/09-config-secrets.md) | 🔴 Nâng cao | |
+| 10 | [Logging, Monitoring & Debug](03-docker/10-logging-monitoring-debug.md) | 🔴 Nâng cao | |
+| 11 | [Security](03-docker/11-security.md) | 🔴 Nâng cao | ⭐ |
+| 12 | [Docker cho Java/Spring Boot](03-docker/12-docker-java-spring.md) | 🔴 Nâng cao | |
+| 13 | [Buildx, Multi-platform & CI](03-docker/13-buildx-multiplatform-ci.md) | 🔴 Nâng cao | |
+| 14 | [Orchestration: Swarm → Kubernetes](03-docker/14-orchestration.md) | 🔴 Nâng cao | |
+
+> Có thể học Docker song song với giai đoạn 2. Bài 15–17 của Spring Boot (Packaging, CI/CD, Deploy) sẽ dễ hơn nhiều nếu đã học bài 1–7 của Docker.
+
+## Giai đoạn 4: Kubernetes cơ bản → nâng cao ([ROADMAP](04-kubernetes/ROADMAP.md))
+
+*Deploy → Scale → Secure → Operate*
+
+| # | Bài | Cấp độ | Must-know |
+|---|-----|--------|:---:|
+| 1 | [Kiến trúc Kubernetes & kubectl](04-kubernetes/01-architecture-kubectl.md) | 🟢 Cơ bản | |
+| 2 | [Pod](04-kubernetes/02-pod.md) | 🟢 Cơ bản | |
+| 3 | [Deployment & Rolling Update](04-kubernetes/03-deployment.md) | 🟢 Cơ bản | ⭐ |
+| 4 | [Service & DNS](04-kubernetes/04-service-dns.md) | 🟢 Cơ bản | ⭐ |
+| 5 | [ConfigMap & Secret](04-kubernetes/05-configmap-secret.md) | 🟢 Cơ bản | |
+| 6 | [Namespace, Label & Selector](04-kubernetes/06-namespace-label.md) | 🟢 Cơ bản | |
+| 7 | [Storage: PV, PVC & StatefulSet](04-kubernetes/07-storage-statefulset.md) | 🟡 Trung cấp | |
+| 8 | [Ingress & Gateway API](04-kubernetes/08-ingress-gateway.md) | 🟡 Trung cấp | ⭐ |
+| 9 | [Probes, Resources & Autoscaling](04-kubernetes/09-probes-resources-autoscaling.md) | 🟡 Trung cấp | ⭐ |
+| 10 | [Job, CronJob & DaemonSet](04-kubernetes/10-job-cronjob-daemonset.md) | 🟡 Trung cấp | |
+| 11 | [Helm](04-kubernetes/11-helm.md) | 🟡 Trung cấp | ⭐ |
+| 12 | [RBAC & Security](04-kubernetes/12-rbac-security.md) | 🟡 Trung cấp | ⭐ |
+| 13 | [Observability](04-kubernetes/13-observability.md) | 🔴 Nâng cao | |
+| 14 | [GitOps & CI/CD](04-kubernetes/14-gitops-cicd.md) | 🔴 Nâng cao | |
+| 15 | [Vận hành cluster](04-kubernetes/15-cluster-operations.md) | 🔴 Nâng cao | |
+| 16 | [Managed K8s, Operator & Service Mesh](04-kubernetes/16-cloud-operator-mesh.md) | 🔴 Nâng cao | |
+
+> Developer: tối thiểu bài 1–12. DevOps/SRE: học trọn 1–16.
 
 ## Cách học gợi ý
 

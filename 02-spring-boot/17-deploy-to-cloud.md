@@ -1,6 +1,6 @@
 # Bài 17: Deploy to Cloud
 
-> Giai đoạn 2: Spring Boot Backend · [← Bài trước](16-ci-cd.md) · [Roadmap](ROADMAP.md) · [Về trang chính →](../README.md)
+> Giai đoạn 2: Spring Boot Backend · [← Bài trước](16-ci-cd.md) · [Roadmap](ROADMAP.md) · [Bài sau →](../03-docker/ROADMAP.md)
 
 > **Project xuyên suốt – BookStore API:** đây là bài cuối. Ta đưa image BookStore (Bài 15) mà pipeline (Bài 16) đã build lên **internet thật**: chọn nền tảng cloud, đặt **Nginx** làm reverse proxy, trỏ domain `api.bookstore.example.com` qua **Cloudflare**, cấp **SSL miễn phí** bằng **Certbot (Let's Encrypt)**, và rà soát **checklist production**.
 
