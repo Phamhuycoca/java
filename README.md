@@ -29,6 +29,11 @@ tailieu/
     ├── 01-architecture-kubectl.md
     ├── ...
     └── 16-cloud-operator-mesh.md
+└── 05-database-index/
+    ├── ROADMAP.md                ← chuyên đề Index (11 bài)
+    ├── 01-index-fundamentals.md
+    ├── ...
+    └── 11-case-study-postgres.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -121,6 +126,26 @@ tailieu/
 | 16 | [Managed K8s, Operator & Service Mesh](04-kubernetes/16-cloud-operator-mesh.md) | 🔴 Nâng cao | |
 
 > Developer: tối thiểu bài 1–12. DevOps/SRE: học trọn 1–16.
+
+## Chuyên đề: Database Index ([ROADMAP](05-database-index/ROADMAP.md))
+
+*Hiểu → Chọn đúng loại → Đọc plan → Tối ưu* · Minh họa trên PostgreSQL, so sánh với MySQL / SQL Server / Oracle.
+
+> Nên học sau Java Core và **trước** Spring Data JPA (giai đoạn 2, bài 6).
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [Index là gì & DB đọc dữ liệu thế nào](05-database-index/01-index-fundamentals.md) | |
+| 2 | [B-Tree Index](05-database-index/02-btree-index.md) | ⭐ |
+| 3 | [Clustered vs Non-clustered](05-database-index/03-clustered-nonclustered.md) | |
+| 4 | [Composite Index](05-database-index/04-composite-index.md) | ⭐ |
+| 5 | [Covering Index & Index-Only Scan](05-database-index/05-covering-index.md) | |
+| 6 | [Unique, Partial & Expression Index](05-database-index/06-unique-partial-expression.md) | |
+| 7 | [Các loại index đặc biệt](05-database-index/07-special-index-types.md) | |
+| 8 | [Đọc Execution Plan](05-database-index/08-execution-plan.md) | ⭐ |
+| 9 | [Khi nào index bị bỏ qua](05-database-index/09-index-pitfalls.md) | ⭐ |
+| 10 | [Chi phí & bảo trì index](05-database-index/10-index-maintenance.md) | |
+| 11 | [Case study: tối ưu bookstore trên PostgreSQL](05-database-index/11-case-study-postgres.md) | 🏆 |
 
 ## Cách học gợi ý
 

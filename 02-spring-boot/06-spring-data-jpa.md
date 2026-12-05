@@ -2,6 +2,8 @@
 
 > Giai đoạn 2: Spring Boot Backend · [← Bài trước](05-exception-handling.md) · [Roadmap](ROADMAP.md) · [Bài sau →](07-spring-security.md)
 
+> 📌 **Nên học trước:** [Chuyên đề Database Index](../05-database-index/ROADMAP.md): B-Tree, composite index, đọc execution plan. Bài này giả định bạn đã biết vì sao một query chậm và index giúp thế nào.
+
 ## 🎯 Mục tiêu
 
 - Ánh xạ **Entity** đúng cách (id, column, enum, auditing, optimistic locking).
