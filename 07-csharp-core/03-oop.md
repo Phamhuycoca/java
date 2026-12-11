@@ -1,6 +1,6 @@
 # Bài 3: OOP — Lập trình hướng đối tượng trong C# ⭐
 
-> Giai đoạn C#-1: C# Core · [← Bài trước](02-syntax-types.md) · [Roadmap](ROADMAP.md) · [Bài sau →](04-struct-record-enum.md)
+> Giai đoạn C#-1: C# Core · [← Bài trước](02-syntax-types.md) · [Roadmap](ROADMAP.md) · [Bài sau →](03b-solid.md)
 
 ## 🎯 Mục tiêu
 
@@ -534,6 +534,8 @@ Muốn đổi cách giảm giá hay gửi thông báo → truyền cài đặt k
 ---
 
 ### 11. SOLID cơ bản
+
+> 📖 Mục này chỉ tóm tắt. Phân tích đầy đủ từng nguyên lý, ví dụ trước/sau bằng C# và Java, cùng các trường hợp không nên áp dụng: xem [Bài 3b: SOLID](03b-solid.md).
 
 | | Nguyên lý | Ý tưởng | Trong ví dụ bookstore |
 |---|---|---|---|

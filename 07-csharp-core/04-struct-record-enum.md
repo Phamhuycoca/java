@@ -1,6 +1,6 @@
 # Bài 4: struct, record, enum
 
-> Giai đoạn C#-1: C# Core · [← Bài trước](03-oop.md) · [Roadmap](ROADMAP.md) · [Bài sau →](05-string-datetime.md)
+> Giai đoạn C#-1: C# Core · [← Bài trước](03b-solid.md) · [Roadmap](ROADMAP.md) · [Bài sau →](05-string-datetime.md)
 
 ## 🎯 Mục tiêu
 

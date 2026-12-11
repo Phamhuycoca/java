@@ -35,7 +35,7 @@ tailieu/
     ├── ...
     └── 11-case-study-postgres.md
 └── 07-csharp-core/
-    ├── ROADMAP.md                ← lộ trình C# Core (14 bài)
+    ├── ROADMAP.md                ← lộ trình C# Core (14 bài + bài 3b SOLID)
     ├── 01-dotnet-platform.md
     ├── ...
     └── 14-performance-memory.md
@@ -166,6 +166,7 @@ tailieu/
 | 1 | [.NET Platform & công cụ](07-csharp-core/01-dotnet-platform.md) | 🟢 Cơ bản | |
 | 2 | [Cú pháp & hệ thống kiểu](07-csharp-core/02-syntax-types.md) | 🟢 Cơ bản | ⭐ |
 | 3 | [OOP](07-csharp-core/03-oop.md) | 🟢 Cơ bản | ⭐ |
+| 3b | [SOLID (C# + Java)](07-csharp-core/03b-solid.md) | 🟢 Cơ bản | ⭐ |
 | 4 | [struct, record, enum](07-csharp-core/04-struct-record-enum.md) | 🟢 Cơ bản | |
 | 5 | [String & Date/Time](07-csharp-core/05-string-datetime.md) | 🟢 Cơ bản | |
 | 6 | [Exception](07-csharp-core/06-exception.md) | 🟡 Trung cấp | ⭐ |

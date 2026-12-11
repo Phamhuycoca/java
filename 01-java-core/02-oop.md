@@ -560,6 +560,8 @@ Luôn dùng `@Override` để compiler bắt lỗi khi bạn tưởng mình over
 
 ### SOLID (cơ bản)
 
+> 📖 Muốn đi sâu hơn: [Bài SOLID (C# + Java)](../07-csharp-core/03b-solid.md) phân tích từng nguyên lý với ví dụ trước/sau bằng cả Java lẫn C#.
+
 | | Nguyên lý | Ý tưởng một câu |
 |---|---|---|
 | **S** | Single Responsibility | Mỗi class chỉ có **một lý do để thay đổi** |

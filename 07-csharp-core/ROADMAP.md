@@ -5,7 +5,7 @@
 > ⭐ = Must-know topic · Nền tảng: **.NET 10 (LTS), C# 14**. Tính năng mới từ C# 12 trở lên được ghi chú phiên bản ngay trong bài.
 
 ```
-CƠ BẢN      [1] .NET Platform → [2] Cú pháp & Kiểu⭐ → [3] OOP⭐ → [4] struct/record/enum → [5] String & Date/Time
+CƠ BẢN      [1] .NET Platform → [2] Cú pháp & Kiểu⭐ → [3] OOP⭐ → [3b] SOLID⭐ → [4] struct/record/enum → [5] String & Date/Time
                                                                                                     ↓
 TRUNG CẤP   [10] LINQ⭐ ← [9] Delegate, Lambda & Event ← [8] Generics ← [7] Collections⭐ ← [6] Exception⭐
                ↓
@@ -35,6 +35,13 @@ NÂNG CAO    [11] Nullable & Pattern Matching⭐ → [12] Async/Await⭐ → [13
 - Kế thừa, `virtual` / `override` / `sealed`, abstract, interface
 - Static class, extension method
 - SOLID cơ bản
+
+## 3b. SOLID ⭐ → [bài học](03b-solid.md)
+- 5 nguyên lý, mỗi nguyên lý: vi phạm → refactor, code **C# và Java** song song
+- SRP theo actor, OCP với Strategy và khi nào `switch` vẫn đúng
+- LSP qua ví dụ `Ebook`/`Book` và `ReadOnlyCollection`
+- ISP với role interface, DIP vs DI vs IoC container
+- Khi nào SOLID thành over-engineering; SOLID trong BookstoreApi
 
 ## 4. struct, record, enum → [bài học](04-struct-record-enum.md)
 - `struct`, `readonly struct`
