@@ -1,6 +1,6 @@
-# Lộ trình Java Backend: Java Core → Spring Boot → Docker → Kubernetes
+# Lộ trình Backend: Java & C#/.NET → Docker → Kubernetes
 
-Bộ tài liệu tự học gồm 2 giai đoạn, mỗi chủ đề là một bài riêng (lý thuyết, code mẫu, lỗi hay gặp, câu hỏi phỏng vấn, bài tập).
+Bộ tài liệu tự học cho backend engineer, gồm hai nhánh ngôn ngữ (**Java / Spring Boot** và **C# / ASP.NET Core**) cùng các phần hạ tầng dùng chung (Docker, Kubernetes, Database Index). Mỗi nhánh có nhiều giai đoạn, mỗi chủ đề là một bài riêng (lý thuyết, code mẫu, lỗi hay gặp, câu hỏi phỏng vấn, bài tập).
 
 > ⭐ = chủ đề bắt buộc phải nắm vững (Must-Know)
 
@@ -34,6 +34,16 @@ tailieu/
     ├── 01-index-fundamentals.md
     ├── ...
     └── 11-case-study-postgres.md
+└── 07-csharp-core/
+    ├── ROADMAP.md                ← lộ trình C# Core (14 bài)
+    ├── 01-dotnet-platform.md
+    ├── ...
+    └── 14-performance-memory.md
+└── 08-aspnet-core/
+    ├── ROADMAP.md                ← lộ trình ASP.NET Core Backend (16 bài)
+    ├── 01-aspnet-core-hosting.md
+    ├── ...
+    └── 16-deploy-cloud.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -147,10 +157,58 @@ tailieu/
 | 10 | [Chi phí & bảo trì index](05-database-index/10-index-maintenance.md) | |
 | 11 | [Case study: tối ưu bookstore trên PostgreSQL](05-database-index/11-case-study-postgres.md) | 🏆 |
 
+## Nhánh C# — Giai đoạn C#-1: C# Core ([ROADMAP](07-csharp-core/ROADMAP.md))
+
+*Learn • Practice • Build Better* · .NET 10 (LTS), C# 14. Không bắt buộc biết Java; người đã học Java xem bảng "Java → C# nhanh" trong ROADMAP.
+
+| # | Bài | Cấp độ | Must-know |
+|---|-----|--------|:---:|
+| 1 | [.NET Platform & công cụ](07-csharp-core/01-dotnet-platform.md) | 🟢 Cơ bản | |
+| 2 | [Cú pháp & hệ thống kiểu](07-csharp-core/02-syntax-types.md) | 🟢 Cơ bản | ⭐ |
+| 3 | [OOP](07-csharp-core/03-oop.md) | 🟢 Cơ bản | ⭐ |
+| 4 | [struct, record, enum](07-csharp-core/04-struct-record-enum.md) | 🟢 Cơ bản | |
+| 5 | [String & Date/Time](07-csharp-core/05-string-datetime.md) | 🟢 Cơ bản | |
+| 6 | [Exception](07-csharp-core/06-exception.md) | 🟡 Trung cấp | ⭐ |
+| 7 | [Collections](07-csharp-core/07-collections.md) | 🟡 Trung cấp | ⭐ |
+| 8 | [Generics](07-csharp-core/08-generics.md) | 🟡 Trung cấp | |
+| 9 | [Delegate, Lambda & Event](07-csharp-core/09-delegate-lambda-event.md) | 🟡 Trung cấp | |
+| 10 | [LINQ](07-csharp-core/10-linq.md) | 🟡 Trung cấp | ⭐ |
+| 11 | [Nullable & Pattern Matching](07-csharp-core/11-nullable-pattern-matching.md) | 🔴 Nâng cao | ⭐ |
+| 12 | [Async/Await & Task](07-csharp-core/12-async-await.md) | 🔴 Nâng cao | ⭐ |
+| 13 | [Concurrency & Parallel](07-csharp-core/13-concurrency.md) | 🔴 Nâng cao | |
+| 14 | [Hiệu năng & Bộ nhớ](07-csharp-core/14-performance-memory.md) | 🔴 Nâng cao | 🏆 |
+
+## Nhánh C# — Giai đoạn C#-2: ASP.NET Core Backend ([ROADMAP](08-aspnet-core/ROADMAP.md))
+
+*Learn → Build → Optimize → Deploy* · Xây một project xuyên suốt **BookstoreApi** (EF Core + PostgreSQL).
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [ASP.NET Core & Hosting](08-aspnet-core/01-aspnet-core-hosting.md) | ⭐ |
+| 2 | [Dependency Injection](08-aspnet-core/02-dependency-injection.md) | ⭐ |
+| 3 | [Web API: Minimal API & Controller](08-aspnet-core/03-web-api.md) | |
+| 4 | [Validation](08-aspnet-core/04-validation.md) | |
+| 5 | [Error Handling](08-aspnet-core/05-error-handling.md) | ⭐ |
+| 6 | [EF Core](08-aspnet-core/06-ef-core.md) | ⭐ |
+| 7 | [Data Access nâng cao](08-aspnet-core/07-data-access-advanced.md) | |
+| 8 | [Authentication & Authorization](08-aspnet-core/08-auth.md) | ⭐ |
+| 9 | [Caching & Rate Limiting](08-aspnet-core/09-caching-rate-limit.md) | |
+| 10 | [HttpClient & Resilience](08-aspnet-core/10-httpclient-resilience.md) | ⭐ |
+| 11 | [Background Jobs & Messaging](08-aspnet-core/11-background-messaging.md) | |
+| 12 | [File & Email](08-aspnet-core/12-files-email.md) | |
+| 13 | [Testing](08-aspnet-core/13-testing.md) | ⭐ |
+| 14 | [Logging & Observability](08-aspnet-core/14-logging-observability.md) | |
+| 15 | [Container & CI/CD](08-aspnet-core/15-container-cicd.md) | ⭐ |
+| 16 | [Deploy to Cloud](08-aspnet-core/16-deploy-cloud.md) | 🏆 |
+
+> Docker, Kubernetes và Database Index dùng chung cho cả hai nhánh. Bài 6 (EF Core) nên học sau chuyên đề Index; bài 15–16 dễ hơn nhiều nếu đã học Docker bài 1–7.
+
 ## Cách học gợi ý
 
 1. Học theo đúng thứ tự: mỗi bài dựa trên kiến thức bài trước.
 2. Mỗi bài: đọc lý thuyết → gõ lại code mẫu (đừng copy) → làm bài tập → tự trả lời câu hỏi phỏng vấn.
 3. Chủ đề ⭐ nên dành gấp đôi thời gian.
-4. Môi trường đề xuất: **JDK 21 (LTS) trở lên**, IntelliJ IDEA, Maven/Gradle, Docker.
-5. Giai đoạn 2: xây **một project xuyên suốt** (ví dụ: API quản lý thư viện sách / shop bán hàng) và thêm tính năng sau mỗi bài.
+4. Môi trường đề xuất:
+   - Nhánh Java: **JDK 21 (LTS) trở lên**, IntelliJ IDEA, Maven/Gradle, Docker.
+   - Nhánh C#: **.NET SDK 10 (LTS)**, Rider / Visual Studio / VS Code + C# Dev Kit, Docker.
+5. Giai đoạn 2 (Spring Boot) và C#-2 (ASP.NET Core): xây **một project xuyên suốt** (ví dụ: API quản lý thư viện sách / shop bán hàng) và thêm tính năng sau mỗi bài.
