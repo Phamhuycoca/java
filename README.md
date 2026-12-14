@@ -34,6 +34,11 @@ tailieu/
     ├── 01-index-fundamentals.md
     ├── ...
     └── 11-case-study-postgres.md
+└── 06-design-patterns/
+    ├── ROADMAP.md                ← chuyên đề Design Pattern GoF, C# + Java (23 bài)
+    ├── 01-singleton.md
+    ├── ...
+    └── 23-visitor.md
 └── 07-csharp-core/
     ├── ROADMAP.md                ← lộ trình C# Core (14 bài + bài 3b SOLID)
     ├── 01-dotnet-platform.md
@@ -156,6 +161,38 @@ tailieu/
 | 9 | [Khi nào index bị bỏ qua](05-database-index/09-index-pitfalls.md) | ⭐ |
 | 10 | [Chi phí & bảo trì index](05-database-index/10-index-maintenance.md) | |
 | 11 | [Case study: tối ưu bookstore trên PostgreSQL](05-database-index/11-case-study-postgres.md) | 🏆 |
+
+## Chuyên đề: Design Pattern ([ROADMAP](06-design-patterns/ROADMAP.md))
+
+*Nhận ra vấn đề → Chọn pattern → Viết đúng → Biết khi nào KHÔNG dùng* · 23 pattern GoF, mỗi ví dụ có **C# và Java** song song, áp dụng vào miền bookstore.
+
+> Nên học sau OOP và [SOLID](07-csharp-core/03b-solid.md), trước hoặc song song với Spring Boot / ASP.NET Core.
+
+| # | Bài | Nhóm | Must-know |
+|---|-----|------|:---:|
+| 1 | [Singleton](06-design-patterns/01-singleton.md) | Creational |  |
+| 2 | [Factory Method](06-design-patterns/02-factory-method.md) | Creational | ⭐ |
+| 3 | [Abstract Factory](06-design-patterns/03-abstract-factory.md) | Creational |  |
+| 4 | [Builder](06-design-patterns/04-builder.md) | Creational | ⭐ |
+| 5 | [Prototype](06-design-patterns/05-prototype.md) | Creational |  |
+| 6 | [Adapter](06-design-patterns/06-adapter.md) | Structural | ⭐ |
+| 7 | [Bridge](06-design-patterns/07-bridge.md) | Structural |  |
+| 8 | [Composite](06-design-patterns/08-composite.md) | Structural |  |
+| 9 | [Decorator](06-design-patterns/09-decorator.md) | Structural | ⭐ |
+| 10 | [Facade](06-design-patterns/10-facade.md) | Structural | ⭐ |
+| 11 | [Flyweight](06-design-patterns/11-flyweight.md) | Structural |  |
+| 12 | [Proxy](06-design-patterns/12-proxy.md) | Structural | ⭐ |
+| 13 | [Chain of Responsibility](06-design-patterns/13-chain-of-responsibility.md) | Behavioral | ⭐ |
+| 14 | [Command](06-design-patterns/14-command.md) | Behavioral |  |
+| 15 | [Interpreter](06-design-patterns/15-interpreter.md) | Behavioral |  |
+| 16 | [Iterator](06-design-patterns/16-iterator.md) | Behavioral |  |
+| 17 | [Mediator](06-design-patterns/17-mediator.md) | Behavioral |  |
+| 18 | [Memento](06-design-patterns/18-memento.md) | Behavioral |  |
+| 19 | [Observer](06-design-patterns/19-observer.md) | Behavioral | ⭐ |
+| 20 | [State](06-design-patterns/20-state.md) | Behavioral | ⭐ |
+| 21 | [Strategy](06-design-patterns/21-strategy.md) | Behavioral | ⭐ |
+| 22 | [Template Method](06-design-patterns/22-template-method.md) | Behavioral | ⭐ |
+| 23 | [Visitor](06-design-patterns/23-visitor.md) | Behavioral |  |
 
 ## Nhánh C# — Giai đoạn C#-1: C# Core ([ROADMAP](07-csharp-core/ROADMAP.md))
 
