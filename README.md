@@ -49,6 +49,11 @@ tailieu/
     ├── 01-aspnet-core-hosting.md
     ├── ...
     └── 16-deploy-cloud.md
+└── 09-rabbitmq/
+    ├── ROADMAP.md                ← chuyên đề RabbitMQ, C# + Java (17 bài)
+    ├── 01-broker-amqp-fundamentals.md
+    ├── ...
+    └── 17-case-study-bookstore.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -240,6 +245,32 @@ tailieu/
 | 16 | [Deploy to Cloud](08-aspnet-core/16-deploy-cloud.md) | 🏆 |
 
 > Docker, Kubernetes và Database Index dùng chung cho cả hai nhánh. Bài 6 (EF Core) nên học sau chuyên đề Index; bài 15–16 dễ hơn nhiều nếu đã học Docker bài 1–7.
+
+## Chuyên đề: RabbitMQ ([ROADMAP](09-rabbitmq/ROADMAP.md))
+
+*Gửi tin cậy → Nhận tin cậy → Không mất, không trùng → Vận hành được* · RabbitMQ 4.x, mỗi ví dụ có **C# (RabbitMQ.Client 7, MassTransit) và Java (Spring AMQP)** song song, xây luồng đặt hàng bookstore.
+
+> Nên học sau Spring Boot hoặc ASP.NET Core và Docker bài 1–7; bài 15–16 dùng thêm kiến thức Kubernetes.
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [Message broker & AMQP 0-9-1](09-rabbitmq/01-broker-amqp-fundamentals.md) | ⭐ |
+| 2 | [Cài đặt & công cụ](09-rabbitmq/02-setup-tools.md) |  |
+| 3 | [Exchange & routing](09-rabbitmq/03-exchanges-routing.md) | ⭐ |
+| 4 | [Queue](09-rabbitmq/04-queues.md) | ⭐ |
+| 5 | [Producer tin cậy](09-rabbitmq/05-reliable-publishing.md) | ⭐ |
+| 6 | [Consumer tin cậy](09-rabbitmq/06-reliable-consuming.md) | ⭐ |
+| 7 | [Retry, Dead Letter & poison message](09-rabbitmq/07-retry-dead-letter.md) | ⭐ |
+| 8 | [Các mẫu messaging](09-rabbitmq/08-messaging-patterns.md) |  |
+| 9 | [Thiết kế message & event](09-rabbitmq/09-message-design.md) |  |
+| 10 | [Spring Boot với Spring AMQP](09-rabbitmq/10-spring-amqp.md) | ⭐ |
+| 11 | [ASP.NET Core với RabbitMQ.Client & MassTransit](09-rabbitmq/11-dotnet-client-masstransit.md) | ⭐ |
+| 12 | [Transactional Outbox & Inbox](09-rabbitmq/12-outbox-inbox.md) | ⭐ |
+| 13 | [Kiểm thử](09-rabbitmq/13-testing.md) |  |
+| 14 | [RabbitMQ Streams](09-rabbitmq/14-streams.md) | 🔵 |
+| 15 | [Cluster & High Availability](09-rabbitmq/15-cluster-ha.md) | 🔴 |
+| 16 | [Vận hành, giám sát & bảo mật](09-rabbitmq/16-operations-security.md) | 🔴 |
+| 17 | [Case study: luồng đặt hàng bookstore](09-rabbitmq/17-case-study-bookstore.md) | 🏆 |
 
 ## Cách học gợi ý
 
