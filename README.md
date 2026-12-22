@@ -59,6 +59,11 @@ tailieu/
     ├── 01-kafka-fundamentals.md
     ├── ...
     └── 17-case-study-bookstore.md
+└── 11-ci-cd/
+    ├── ROADMAP.md                ← chuyên đề CI/CD, C# + Java (16 bài)
+    ├── 01-ci-cd-fundamentals.md
+    ├── ...
+    └── 16-case-study-bookstore.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -302,6 +307,31 @@ tailieu/
 | 15 | [Cluster, hiệu năng & tuning](10-kafka/15-cluster-performance.md) | 🔴 |
 | 16 | [Vận hành, giám sát & bảo mật](10-kafka/16-operations-security.md) | 🔴 |
 | 17 | [Case study: nền tảng sự kiện bookstore](10-kafka/17-case-study-bookstore.md) | 🏆 |
+
+## Chuyên đề: CI/CD ([ROADMAP](11-ci-cd/ROADMAP.md))
+
+*Tích hợp thường xuyên → Kiểm tra tự động → Build một lần → Deploy nhiều nơi → Quay lui nhanh* · GitHub Actions là công cụ chính, có bài so sánh GitLab CI và Jenkins; ví dụ cho cả **.NET và Java**, đưa bookstore từ deploy bằng tay tới nhiều lần mỗi ngày.
+
+> Nên học sau Docker bài 1–8 và Spring Boot hoặc ASP.NET Core; bài 9–12 dùng thêm kiến thức Kubernetes.
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [CI/CD là gì, và để làm gì](11-ci-cd/01-ci-cd-fundamentals.md) | ⭐ |
+| 2 | [Git & quy trình pull request](11-ci-cd/02-git-pull-request.md) | ⭐ |
+| 3 | [GitHub Actions cốt lõi](11-ci-cd/03-github-actions-core.md) | ⭐ |
+| 4 | [GitHub Actions nâng cao](11-ci-cd/04-github-actions-advanced.md) |  |
+| 5 | [Build & test tự động](11-ci-cd/05-build-test.md) | ⭐ |
+| 6 | [Quality gate](11-ci-cd/06-quality-gates.md) |  |
+| 7 | [Artifact, phiên bản & phát hành](11-ci-cd/07-artifacts-versioning-release.md) | ⭐ |
+| 8 | [Bảo mật pipeline](11-ci-cd/08-pipeline-security.md) | ⭐ |
+| 9 | [Môi trường & deploy tự động](11-ci-cd/09-environments-deployment.md) | ⭐ |
+| 10 | [Migration database trong CI/CD](11-ci-cd/10-database-migrations.md) | ⭐ |
+| 11 | [Chiến lược triển khai](11-ci-cd/11-deployment-strategies.md) | ⭐ |
+| 12 | [GitOps & quảng bá bản phát hành](11-ci-cd/12-gitops-promotion.md) | ⭐ |
+| 13 | [GitLab CI & Jenkins](11-ci-cd/13-gitlab-jenkins.md) | 🔵 |
+| 14 | [Monorepo & tốc độ pipeline](11-ci-cd/14-monorepo-performance.md) | 🔴 |
+| 15 | [Đo lường & vận hành pipeline](11-ci-cd/15-metrics-operations.md) | 🔴 |
+| 16 | [Case study: pipeline của bookstore](11-ci-cd/16-case-study-bookstore.md) | 🏆 |
 
 ## Cách học gợi ý
 

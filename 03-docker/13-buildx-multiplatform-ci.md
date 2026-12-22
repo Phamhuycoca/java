@@ -276,7 +276,7 @@ jobs:
 
       # 2) Scan: fail pipeline nếu có lỗ hổng CRITICAL đã có bản vá
       - name: Trivy scan
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: bookstore-api:scan
           severity: CRITICAL
@@ -331,7 +331,7 @@ Giải thích các điểm quan trọng:
 | `sbom`, `provenance` | Gắn attestation SBOM và SLSA provenance vào image index |
 | `outputs.digest` | Digest của image index → ký theo digest, không ký theo tag |
 
-> PR từ fork không có quyền ghi package và không có secret → các bước push/sign đã chặn bằng `if: github.event_name != 'pull_request'`. Phiên bản action (`@v3`, `@v5`, `@v6`, `trivy-action@0.28.0`) có thể đã có bản mới hơn khi bạn đọc; kiểm tra trang GitHub của từng action. Tổ chức khắt khe về bảo mật nên ghim action theo **commit SHA**.
+> PR từ fork không có quyền ghi package và không có secret → các bước push/sign đã chặn bằng `if: github.event_name != 'pull_request'`. Phiên bản action (`@v3`, `@v5`, `@v6`, `trivy-action@v0.36.0`) có thể đã có bản mới hơn khi bạn đọc; kiểm tra trang GitHub của từng action. Tag của action có thể bị trỏ sang mã khác: tháng 3/2026, gần như mọi tag cũ của `trivy-action` đã bị chiếm trong khoảng 12 giờ. Vì vậy hãy khóa phiên bản bằng lockfile hoặc **commit SHA**, xem [CI/CD bài 8](../11-ci-cd/08-pipeline-security.md).
 
 Quy tắc tag điển hình mà workflow trên tạo ra:
 
