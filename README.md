@@ -64,6 +64,11 @@ tailieu/
     ├── 01-ci-cd-fundamentals.md
     ├── ...
     └── 16-case-study-bookstore.md
+└── 12-redis/
+    ├── ROADMAP.md                ← chuyên đề Redis, C# + Java (16 bài)
+    ├── 01-redis-fundamentals.md
+    ├── ...
+    └── 16-case-study-bookstore.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -332,6 +337,31 @@ tailieu/
 | 14 | [Monorepo & tốc độ pipeline](11-ci-cd/14-monorepo-performance.md) | 🔴 |
 | 15 | [Đo lường & vận hành pipeline](11-ci-cd/15-metrics-operations.md) | 🔴 |
 | 16 | [Case study: pipeline của bookstore](11-ci-cd/16-case-study-bookstore.md) | 🏆 |
+
+## Chuyên đề: Redis ([ROADMAP](12-redis/ROADMAP.md))
+
+*Cấu trúc dữ liệu → Cache → Script nguyên tử → Giới hạn tốc độ → Khóa → Vận hành* · Redis 8 (áp dụng được phần lớn cho Valkey); ví dụ cho cả **.NET (StackExchange.Redis) và Java (Spring Data Redis)**, xây dần tới một đợt flash sale của bookstore.
+
+> Nên học sau Spring Boot hoặc ASP.NET Core và Docker cơ bản.
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [Redis là gì, và để làm gì](12-redis/01-redis-fundamentals.md) | ⭐ |
+| 2 | [Cài đặt & công cụ](12-redis/02-setup-tools.md) |  |
+| 3 | [Cấu trúc dữ liệu cốt lõi](12-redis/03-data-structures.md) | ⭐ |
+| 4 | [Key, TTL & bộ nhớ](12-redis/04-keys-ttl-memory.md) | ⭐ |
+| 5 | [Cache đúng cách](12-redis/05-caching-patterns.md) | ⭐ |
+| 6 | [Pipeline, transaction & script](12-redis/06-pipeline-transaction-lua.md) | ⭐ |
+| 7 | [Đếm & giới hạn tốc độ](12-redis/07-counters-rate-limiting.md) |  |
+| 8 | [Khóa phân tán](12-redis/08-distributed-locks.md) | ⭐ |
+| 9 | [Pub/Sub & Streams](12-redis/09-pubsub-streams.md) | ⭐ |
+| 10 | [Cấu trúc đặc biệt](12-redis/10-special-structures.md) | 🔵 |
+| 11 | [Spring Data Redis](12-redis/11-spring-data-redis.md) | ⭐ |
+| 12 | [ASP.NET Core với StackExchange.Redis](12-redis/12-dotnet-stackexchange-redis.md) | ⭐ |
+| 13 | [Persistence & sao lưu](12-redis/13-persistence-backup.md) | ⭐ |
+| 14 | [Replication, Sentinel & Cluster](12-redis/14-replication-sentinel-cluster.md) | 🔴 |
+| 15 | [Hiệu năng, giám sát & bảo mật](12-redis/15-performance-operations-security.md) | 🔴 |
+| 16 | [Case study: flash sale bookstore](12-redis/16-case-study-bookstore.md) | 🏆 |
 
 ## Cách học gợi ý
 
