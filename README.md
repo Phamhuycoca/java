@@ -54,6 +54,11 @@ tailieu/
     ├── 01-broker-amqp-fundamentals.md
     ├── ...
     └── 17-case-study-bookstore.md
+└── 10-kafka/
+    ├── ROADMAP.md                ← chuyên đề Kafka, C# + Java (17 bài)
+    ├── 01-kafka-fundamentals.md
+    ├── ...
+    └── 17-case-study-bookstore.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -271,6 +276,32 @@ tailieu/
 | 15 | [Cluster & High Availability](09-rabbitmq/15-cluster-ha.md) | 🔴 |
 | 16 | [Vận hành, giám sát & bảo mật](09-rabbitmq/16-operations-security.md) | 🔴 |
 | 17 | [Case study: luồng đặt hàng bookstore](09-rabbitmq/17-case-study-bookstore.md) | 🏆 |
+
+## Chuyên đề: Kafka ([ROADMAP](10-kafka/ROADMAP.md))
+
+*Hiểu log → Chia partition đúng → Gửi không mất → Đọc không sót, không trùng → Vận hành được* · Kafka 4.x (KRaft), mỗi ví dụ có **C# (Confluent.Kafka) và Java (Spring Kafka)** song song, xây nền tảng sự kiện bookstore.
+
+> Nên học sau Spring Boot hoặc ASP.NET Core và Docker bài 1–7. Không bắt buộc học RabbitMQ trước; bài 16 dùng thêm kiến thức Kubernetes.
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [Kafka & mô hình event log](10-kafka/01-kafka-fundamentals.md) | ⭐ |
+| 2 | [Cài đặt & công cụ](10-kafka/02-setup-tools.md) |  |
+| 3 | [Topic, partition & replication](10-kafka/03-topics-partitions-replication.md) | ⭐ |
+| 4 | [Lưu trữ, retention & log compaction](10-kafka/04-storage-retention-compaction.md) |  |
+| 5 | [Producer tin cậy](10-kafka/05-reliable-producer.md) | ⭐ |
+| 6 | [Consumer & consumer group](10-kafka/06-consumer-groups.md) | ⭐ |
+| 7 | [Xử lý lỗi, retry & dead letter topic](10-kafka/07-error-handling-retry-dlt.md) | ⭐ |
+| 8 | [Exactly-once & transaction](10-kafka/08-exactly-once-transactions.md) | 🔴 |
+| 9 | [Schema & thiết kế event](10-kafka/09-schema-event-design.md) | ⭐ |
+| 10 | [Spring Boot với Spring Kafka](10-kafka/10-spring-kafka.md) | ⭐ |
+| 11 | [ASP.NET Core với Confluent.Kafka](10-kafka/11-dotnet-confluent-kafka.md) | ⭐ |
+| 12 | [Outbox, CDC & Kafka Connect](10-kafka/12-outbox-cdc-connect.md) | ⭐ |
+| 13 | [Kiểm thử](10-kafka/13-testing.md) |  |
+| 14 | [Kafka Streams & xử lý luồng](10-kafka/14-kafka-streams.md) | 🔵 |
+| 15 | [Cluster, hiệu năng & tuning](10-kafka/15-cluster-performance.md) | 🔴 |
+| 16 | [Vận hành, giám sát & bảo mật](10-kafka/16-operations-security.md) | 🔴 |
+| 17 | [Case study: nền tảng sự kiện bookstore](10-kafka/17-case-study-bookstore.md) | 🏆 |
 
 ## Cách học gợi ý
 
