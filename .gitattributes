@@ -1,0 +1,14 @@
+# Text luôn là LF, cả trong repo lẫn thư mục làm việc, trên mọi máy.
+# Có eol=lf thì core.autocrlf của từng người không còn tác dụng, và hết cảnh báo "LF will be replaced by CRLF".
+* text=auto eol=lf
+
+# Script Windows: luôn CRLF
+*.cmd        text eol=crlf
+*.bat        text eol=crlf
+
+# File nhị phân: không đổi xuống dòng, không diff
+*.png        binary
+*.jpg        binary
+*.gif        binary
+*.pdf        binary
+*.zip        binary
