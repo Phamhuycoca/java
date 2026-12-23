@@ -69,6 +69,11 @@ tailieu/
     ├── 01-redis-fundamentals.md
     ├── ...
     └── 16-case-study-bookstore.md
+└── 13-git/
+    ├── ROADMAP.md                ← chuyên đề Git, C# + Java (14 bài)
+    ├── 01-git-fundamentals.md
+    ├── ...
+    └── 14-case-study-bookstore.md
 ```
 
 ## Giai đoạn 1: Java Core ([ROADMAP](01-java-core/ROADMAP.md))
@@ -362,6 +367,29 @@ tailieu/
 | 14 | [Replication, Sentinel & Cluster](12-redis/14-replication-sentinel-cluster.md) | 🔴 |
 | 15 | [Hiệu năng, giám sát & bảo mật](12-redis/15-performance-operations-security.md) | 🔴 |
 | 16 | [Case study: flash sale bookstore](12-redis/16-case-study-bookstore.md) | 🏆 |
+
+## Chuyên đề: Git ([ROADMAP](13-git/ROADMAP.md))
+
+*Mô hình → Commit có chủ đích → Nhánh & xung đột → Hoàn tác an toàn → Điều tra → Bảo mật & repo lớn* · viết theo Git 2.98, phần lớn lệnh chạy từ 2.40; chỗ nào khác nhau thì có **cả .NET và Java**, kết thúc bằng một ngày năm sự cố của bookstore.
+
+> Không cần học gì trước. Nên học **trước** mọi chuyên đề khác. Quy trình pull request của team nằm ở [CI/CD bài 2](11-ci-cd/02-git-pull-request.md).
+
+| # | Bài | Must-know |
+|---|-----|:---:|
+| 1 | [Git là gì, và mô hình của nó](13-git/01-git-fundamentals.md) | ⭐ |
+| 2 | [Cài đặt & cấu hình](13-git/02-setup-config.md) |  |
+| 3 | [Commit có chủ đích](13-git/03-commits-staging.md) | ⭐ |
+| 4 | [Bên trong Git](13-git/04-git-internals.md) | ⭐ |
+| 5 | [Nhánh & merge](13-git/05-branch-merge.md) | ⭐ |
+| 6 | [Xử lý xung đột](13-git/06-conflicts.md) | ⭐ |
+| 7 | [Remote: fetch, pull, push](13-git/07-remotes.md) | ⭐ |
+| 8 | [Rebase & lịch sử sạch](13-git/08-rebase-history.md) | ⭐ |
+| 9 | [Hoàn tác & cứu dữ liệu](13-git/09-undo-recovery.md) | ⭐ |
+| 10 | [Điều tra lịch sử](13-git/10-history-bisect.md) | ⭐ |
+| 11 | [Công cụ hằng ngày](13-git/11-daily-tools.md) |  |
+| 12 | [Bảo mật](13-git/12-security.md) | 🔴 |
+| 13 | [Repo lớn, submodule & LFS](13-git/13-large-repos.md) | 🔴 |
+| 14 | [Case study: một ngày tệ hại của bookstore](13-git/14-case-study-bookstore.md) | 🏆 |
 
 ## Cách học gợi ý
 
